@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+nav{
+    position: absolute;
+    top: 20px;
+    right: 20px; 
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+    margin-left: 25px; 
+    font-size: 18px;
+    font-weight: 500;
+}
+
+nav a:hover{
+    color: rgb(165, 148, 211);
+}
+
+.image{
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    width: 45px; 
+    height: auto;
+}

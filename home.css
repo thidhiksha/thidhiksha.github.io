@@ -30,3 +30,13 @@ nav a:hover{
     width: 45px; 
     height: auto;
 }
+@media screen and (max-width:768px){
+
+    nav{
+        position: static;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 70px;
+    }
+}
